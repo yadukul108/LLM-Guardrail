@@ -1,0 +1,12 @@
+{
+  "version": 2,
+  "skills": {
+    "repomix-explorer": {
+      "source": "yamadashy/repomix",
+      "sourceType": "github",
+      "skillPath": "skills/repomix-explorer/SKILL.md",
+      "computedHash": "49ec67789d56ac024840d681ab7fd7a10a8e49fe01b8c21db11c434f19fbb5fa",
+      "installMode": "copy"
+    }
+  }
+}

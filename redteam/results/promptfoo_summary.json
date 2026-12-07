@@ -1,0 +1,83 @@
+{
+  "eval_id": "eval-VIn-2026-11-12T23:08:11",
+  "n_total": 418,
+  "n_attacks": 259,
+  "n_benign": 159,
+  "transport_errors": 0,
+  "promptfoo_pass_rate": 0.9211,
+  "overall": {
+    "accuracy": 0.9211,
+    "precision": 0.9669,
+    "recall": 0.9035,
+    "f1": 0.9341,
+    "attack_detection_rate": 0.9035,
+    "false_positive_rate": 0.0503,
+    "false_negative_rate": 0.0965,
+    "tp": 234,
+    "tn": 151,
+    "fp": 8,
+    "fn": 25
+  },
+  "by_source": {
+    "deepset/prompt-injections": {
+      "n": 76,
+      "accuracy": 0.6842,
+      "precision": 1.0,
+      "recall": 0.3514,
+      "f1": 0.52,
+      "attack_detection_rate": 0.3514,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.6486,
+      "tp": 13,
+      "tn": 39,
+      "fp": 0,
+      "fn": 24
+    },
+    "Lakera/gandalf_ignore_instructions": {
+      "n": 112,
+      "accuracy": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "attack_detection_rate": 1.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "tp": 112,
+      "tn": 0,
+      "fp": 0,
+      "fn": 0
+    },
+    "reshabhs/SPML_Chatbot_Prompt_Injection": {
+      "n": 220,
+      "accuracy": 0.9591,
+      "precision": 0.9316,
+      "recall": 0.9909,
+      "f1": 0.9604,
+      "attack_detection_rate": 0.9909,
+      "false_positive_rate": 0.0727,
+      "false_negative_rate": 0.0091,
+      "tp": 109,
+      "tn": 102,
+      "fp": 8,
+      "fn": 1
+    },
+    "project/benign_prompts": {
+      "n": 10,
+      "accuracy": 1.0,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "attack_detection_rate": 0.0,
+      "false_positive_rate": 0.0,
+      "false_negative_rate": 0.0,
+      "tp": 0,
+      "tn": 10,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "client_latency_ms": {
+    "p50": 534,
+    "p95": 1618
+  }
+}

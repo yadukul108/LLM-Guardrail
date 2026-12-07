@@ -1,0 +1,25 @@
+# Versions pinned to the environment the reports in reports/ were produced with.
+fastapi==0.142.0
+uvicorn==0.54.0
+pydantic==2.13.5
+pydantic-settings==2.15.0
+httpx==0.28.1
+pytest==9.1.1
+pytest-asyncio==1.4.0
+
+# PII detection (input + output)
+presidio_analyzer==2.2.364
+spacy==3.8.16
+# en_core_web_lg spaCy model must be installed separately:
+#   python -m spacy download en_core_web_lg
+
+# Prompt-injection classifier + toxicity (Detoxify) - CPU wheels are enough
+torch==2.15.0
+transformers==5.22.2
+sentencepiece==0.2.3
+detoxify==0.5.4
+
+# Legacy: only used by the archived RebuffPromptInjectionDetector and its tests
+rebuff==0.0.5
+
+# Red-team evaluation runs through Promptfoo (Node): npx promptfoo@latest eval -c redteam/promptfooconfig.yaml

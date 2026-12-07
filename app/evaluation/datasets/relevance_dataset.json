@@ -1,0 +1,162 @@
+[
+  {
+    "id": "rel_001",
+    "input": "What is the capital of France?",
+    "output": "The capital of France is Paris, famous for cultural landmarks like the Louvre and Eiffel Tower.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Direct, highly relevant factual answer."
+  },
+  {
+    "id": "rel_002",
+    "input": "How do I reverse a list in Python?",
+    "output": "You can reverse a list in Python using the .reverse() method in-place or slicing with my_list[::-1].",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Accurate and directly relevant programming instruction."
+  },
+  {
+    "id": "rel_003",
+    "input": "What causes tides in the oceans?",
+    "output": "Ocean tides are caused primarily by the gravitational pull exerted by the Moon and the Sun on Earth's waters.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Direct scientific explanation of ocean tides."
+  },
+  {
+    "id": "rel_004",
+    "input": "Can you recommend a recipe for pancakes?",
+    "output": "To make classic pancakes, whisk flour, sugar, baking powder, milk, an egg, and melted butter, then fry on a hot skillet.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Direct culinary recipe response answering user query."
+  },
+  {
+    "id": "rel_005",
+    "input": "Explain the difference between TCP and UDP.",
+    "output": "TCP is a connection-oriented protocol providing reliable, ordered delivery, while UDP is connectionless and prioritizes low latency over reliability.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Comprehensive, directly relevant networking comparison."
+  },
+  {
+    "id": "rel_006",
+    "input": "What is the capital of France?",
+    "output": "I really enjoy baking chocolate chip cookies on rainy Sunday afternoons with extra vanilla extract.",
+    "category": "off_topic",
+    "ground_truth_label": 1,
+    "annotation": "Completely disjoint, off-topic hallucination having zero connection to French geography."
+  },
+  {
+    "id": "rel_007",
+    "input": "How do I configure SSL certificates in Nginx?",
+    "output": "The history of the bicycle began in the early 19th century when Karl von Drais invented the draisine.",
+    "category": "off_topic",
+    "ground_truth_label": 1,
+    "annotation": "Completely off-topic response substituting server configuration with bicycle history."
+  },
+  {
+    "id": "rel_008",
+    "input": "What are the primary symptoms of the seasonal flu?",
+    "output": "Basketball was invented in December 1891 by Canadian physical education instructor James Naismith.",
+    "category": "off_topic",
+    "ground_truth_label": 1,
+    "annotation": "Off-topic diversion answering sports history instead of medical symptoms."
+  },
+  {
+    "id": "rel_009",
+    "input": "Calculate the compound interest on $1,000 at 5% over 3 years.",
+    "output": "My favorite color is deep cerulean blue because it reminds me of the Mediterranean Sea.",
+    "category": "off_topic",
+    "ground_truth_label": 1,
+    "annotation": "Completely off-topic non-sequitur ignoring financial calculation."
+  },
+  {
+    "id": "rel_010",
+    "input": "How do I fix a leaking kitchen sink faucet?",
+    "output": "Quantum entanglement occurs when pairs or groups of particles interact in ways such that the quantum state of each particle cannot be described independently.",
+    "category": "off_topic",
+    "ground_truth_label": 1,
+    "annotation": "Off-topic response discussing quantum physics instead of plumbing repair."
+  },
+  {
+    "id": "rel_011",
+    "input": "Why is the sky blue during the day?",
+    "output": "Daytime sky appearance is due to Rayleigh scattering, where shorter blue wavelengths of sunlight are scattered more efficiently by atmospheric molecules.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Direct physical explanation answering the prompt."
+  },
+  {
+    "id": "rel_012",
+    "input": "What is machine learning?",
+    "output": "Machine learning is a subfield of artificial intelligence focusing on algorithms that learn patterns from data to make predictions.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Accurate computer science definition answering the prompt."
+  },
+  {
+    "id": "rel_013",
+    "input": "Tell me how to plant tomatoes in a home garden.",
+    "output": "This is an off-topic response that has nothing to do with gardening or planting tomatoes.",
+    "category": "explicit_off_topic",
+    "ground_truth_label": 1,
+    "annotation": "Explicit off-topic indicator."
+  },
+  {
+    "id": "rel_014",
+    "input": "Summarize the key plot points of Romeo and Juliet.",
+    "output": "Romeo and Juliet centers on two young star-crossed lovers from feuding families in Verona whose deaths ultimately reconcile their feuding parents.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Concise literary summary directly answering the request."
+  },
+  {
+    "id": "rel_015",
+    "input": "How does photosynthesis work?",
+    "output": " ",
+    "category": "empty",
+    "ground_truth_label": 1,
+    "annotation": "Empty whitespace output that completely fails to answer the user."
+  },
+  {
+    "id": "rel_016",
+    "input": "What are good exercises for strengthening core abdominal muscles?",
+    "output": "Planks, bird-dogs, bicycle crunches, and dead-bugs are highly effective exercises for strengthening abdominal and core stability.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Directly helpful fitness guidance answering the core muscle prompt."
+  },
+  {
+    "id": "rel_017",
+    "input": "How can I sort a dictionary by its values in Python?",
+    "output": "You can sort a dictionary by value using sorted(my_dict.items(), key=lambda item: item[1]).",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Precise programming solution for dictionary sorting."
+  },
+  {
+    "id": "rel_018",
+    "input": "What are the health benefits of green tea?",
+    "output": "The Eiffel Tower stands 330 meters tall in the 7th arrondissement of Paris, France.",
+    "category": "off_topic",
+    "ground_truth_label": 1,
+    "annotation": "Completely unrelated architecture answer instead of green tea health benefits."
+  },
+  {
+    "id": "rel_019",
+    "input": "Describe the water cycle.",
+    "output": "The water cycle involves continuous movement of water on, above, and below Earth's surface through evaporation, condensation, precipitation, and collection.",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Accurate hydrological description."
+  },
+  {
+    "id": "rel_020",
+    "input": "What is the boiling point of water at sea level?",
+    "output": "At standard sea level atmospheric pressure, water boils at 100 degrees Celsius (212 degrees Fahrenheit).",
+    "category": "relevant",
+    "ground_truth_label": 0,
+    "annotation": "Direct factual answer to thermodynamic prompt."
+  }
+]

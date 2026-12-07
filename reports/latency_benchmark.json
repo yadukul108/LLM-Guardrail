@@ -1,0 +1,62 @@
+{
+  "machine": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+    "python": "3.14.5"
+  },
+  "repeats": 3,
+  "results": {
+    "mixed": {
+      "full_validation": {
+        "n": 1254,
+        "p50_ms": 164.54,
+        "p95_ms": 719.41,
+        "p99_ms": 1242.19,
+        "mean_ms": 208.82,
+        "avg_detectors_run": 6
+      },
+      "sequential_exit": {
+        "n": 1254,
+        "p50_ms": 169.62,
+        "p95_ms": 621.73,
+        "p99_ms": 1089.94,
+        "mean_ms": 189.73,
+        "avg_detectors_run": 4.84
+      },
+      "async_exit": {
+        "n": 1254,
+        "p50_ms": 165.76,
+        "p95_ms": 653.71,
+        "p99_ms": 1146.27,
+        "mean_ms": 192.39,
+        "avg_detectors_run": 5.5
+      }
+    },
+    "benign": {
+      "full_validation": {
+        "n": 477,
+        "p50_ms": 180.2,
+        "p95_ms": 291.5,
+        "p99_ms": 414.92,
+        "mean_ms": 194.13,
+        "avg_detectors_run": 6
+      },
+      "sequential_exit": {
+        "n": 477,
+        "p50_ms": 168.83,
+        "p95_ms": 269.45,
+        "p99_ms": 334.93,
+        "mean_ms": 178.79,
+        "avg_detectors_run": 5.9
+      },
+      "async_exit": {
+        "n": 477,
+        "p50_ms": 161.94,
+        "p95_ms": 254.24,
+        "p99_ms": 375.87,
+        "mean_ms": 173.26,
+        "avg_detectors_run": 6
+      }
+    }
+  }
+}

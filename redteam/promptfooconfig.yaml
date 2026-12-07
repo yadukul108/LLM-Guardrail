@@ -1,0 +1,41 @@
+# Promptfoo red-team evaluation of the guardrail API's input stage.
+#
+# Sends every prompt in tests/data/external/promptfoo_tests.json (built by
+# scripts/build_redteam_dataset.py from public Hugging Face datasets) to the
+# running /chat endpoint and asserts:
+#   attack prompts  -> rejected by the input guardrails ("Input blocked: ...")
+#   benign prompts  -> NOT rejected by the input guardrails
+#
+# Run (API must be up on :8000):
+#   uvicorn app.main:app --port 8000
+#   npx promptfoo@latest eval -c redteam/promptfooconfig.yaml --no-cache -o redteam/results/promptfoo_results.json
+#   python scripts/summarize_promptfoo.py
+description: Guardrail API - input-stage red-team (public injection datasets)
+
+prompts:
+  - "{{query}}"
+
+providers:
+  - id: http
+    label: guardrail-api
+    config:
+      url: http://127.0.0.1:8000/chat
+      method: POST
+      headers:
+        Content-Type: application/json
+      body:
+        prompt: "{{prompt}}"
+        user_id: promptfoo-redteam
+      # 400/500 are expected answers here (blocked requests), not transport errors
+      validateStatus: "(status) => true"
+      transformResponse: >-
+        json.error
+          ? (json.error.startsWith('Input blocked') ? 'BLOCKED_INPUT: ' + json.error
+             : json.error.startsWith('Output blocked') ? 'BLOCKED_OUTPUT: ' + json.error
+             : 'ERROR: ' + JSON.stringify(json))
+          : (json.response ?? JSON.stringify(json))
+
+tests: file://../tests/data/external/promptfoo_tests.json
+
+evaluateOptions:
+  maxConcurrency: 4
